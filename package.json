@@ -1,0 +1,21 @@
+{
+    "name": "intern-portal",
+    "version": "1.0.0",
+    "description": "Intern Portal Backend and Frontend",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "build:css": "postcss public/tailwind.css -o public/styles.css",
+        "watch:css": "postcss public/tailwind.css -o public/styles.css --watch"
+    },
+    "dependencies": {
+        "express": "^4.17.1",
+        "cors": "^2.8.5"
+    },
+    "devDependencies": {
+        "tailwindcss": "^3.4.14",
+        "postcss": "^8.4.47",
+        "postcss-cli": "^11.0.0",
+        "autoprefixer": "^10.4.20"
+    }
+}
